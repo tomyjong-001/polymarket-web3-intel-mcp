@@ -1,5 +1,7 @@
 # polymarket-web3-intel-mcp
 
+[![polymarket-web3-intel-mcp MCP server](https://glama.ai/mcp/servers/tomyjong-001/polymarket-web3-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tomyjong-001/polymarket-web3-intel-mcp)
+
 > **Zero-dependency Model Context Protocol (MCP) server & HTTP 402 (`x402`) Base USDC API** giving AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) live access to:
 > 1. **Polymarket Alpha Signals** — Multi-outcome `negRisk` structural bundle arbitrage, filtered non-crypto high-velocity near-certainty opportunities (automatically blocking volatile short-gamma crypto price traps), and wide-spread market-making candidates.
 > 2. **Verified Web3 Security Bounties** — Live, spam-filtered smart contract audit competitions & bug bounties from Immunefi (170+ active programs).
@@ -46,9 +48,17 @@ Add to your `mcp_config.json` (or `claude_desktop_config.json`):
 ## Run Your Own x402 Base USDC Pay-Per-Call Server
 Monetize live agent queries directly to your Base Mainnet wallet (`$0.01 USDC/call`, no KYC, no Stripe):
 
+### Local Node.js
 ```bash
 WALLET_ADDRESS=0xYourBaseAddress node ./src/x402_server.mjs
 ```
+
+### Cloudflare Workers (100,000 Free Requests/Day)
+```bash
+cd cloudflare
+npx wrangler deploy
+```
+Exposes `/api/v1/preview` (free sample), `/api/v1/polymarket/signals` (`$0.01 Base USDC`), and `/api/v1/bounties/verified` (`$0.01 Base USDC`).
 
 ---
 

@@ -1,0 +1,7 @@
+name = "polymarket-web3-intel-x402"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+WALLET_ADDRESS = "0x5EfC1e8cB9455585207F80Eb2f0d2C4E39e2ABA1"
+BASE_RPC_URL = "https://mainnet.base.org"
