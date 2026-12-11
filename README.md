@@ -53,12 +53,17 @@ Monetize live agent queries directly to your Base Mainnet wallet (`$0.01 USDC/ca
 WALLET_ADDRESS=0xYourBaseAddress node ./src/x402_server.mjs
 ```
 
-### Cloudflare Workers (100,000 Free Requests/Day)
+### Live Hosted x402 Edge Endpoint (Ready to Call Now)
+* **Catalog:** `https://polymarket-web3-intel-x402.tomyjong001.workers.dev/`
+* **Free Preview:** `https://polymarket-web3-intel-x402.tomyjong001.workers.dev/api/v1/preview`
+* **Paid Polymarket Signals (`$0.01 Base USDC`):** `https://polymarket-web3-intel-x402.tomyjong001.workers.dev/api/v1/polymarket/signals`
+* **Paid Verified Web3 Bounties (`$0.01 Base USDC`):** `https://polymarket-web3-intel-x402.tomyjong001.workers.dev/api/v1/bounties/verified`
+
+### Deploy Your Own on Cloudflare Workers (100,000 Free Requests/Day)
 ```bash
 cd cloudflare
 npx wrangler deploy
 ```
-Exposes `/api/v1/preview` (free sample), `/api/v1/polymarket/signals` (`$0.01 Base USDC`), and `/api/v1/bounties/verified` (`$0.01 Base USDC`).
 
 ---
 
