@@ -1,0 +1,30 @@
+{
+  "name": "polymarket-web3-intel-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server & x402 Base USDC API for live Polymarket arbitrage/velocity signals and spam-filtered Web3 security bounties.",
+  "type": "module",
+  "bin": {
+    "polymarket-web3-intel-mcp": "./bin/mcp.mjs"
+  },
+  "scripts": {
+    "start:mcp": "node ./bin/mcp.mjs",
+    "start:x402": "node ./src/x402_server.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "polymarket",
+    "arbitrage",
+    "prediction-markets",
+    "web3",
+    "bug-bounty",
+    "x402",
+    "base",
+    "usdc",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
